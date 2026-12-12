@@ -1,0 +1,29 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Vector database
+faiss_index/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+
+# Generated files
+evaluation_results.csv
+generated_test_cases.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,89 @@
+SOFTWARE REQUIREMENTS SPECIFICATION
+
+Project: E-Commerce Management System
+Version: 1.0
+
+1. USER REGISTRATION — FR-001
+
+Users must register using a valid email address, full name and password.
+
+Duplicate email addresses are not permitted.
+
+All mandatory fields must be completed before registration.
+
+2. PASSWORD VALIDATION — FR-002
+
+Passwords must contain:
+
+- Minimum 8 characters
+- Maximum 20 characters
+- At least one uppercase letter
+- At least one lowercase letter
+- At least one numerical digit
+- At least one special character
+
+Passwords that do not meet these requirements must be rejected.
+
+3. USER LOGIN — FR-003
+
+Registered users must log in using their email address and password.
+
+Valid credentials must allow access to the dashboard.
+
+Invalid credentials must display an error message.
+
+After five consecutive failed login attempts, the account must be locked for 15 minutes.
+
+4. PASSWORD RECOVERY — FR-004
+
+Users can request a password reset using their registered email address.
+
+The password reset link expires after 10 minutes.
+
+Expired password reset links must be rejected.
+
+5. SHOPPING CART — FR-005
+
+Users can add, remove and update products in their shopping cart.
+
+The minimum product quantity is 1.
+
+The maximum product quantity is 10 per item.
+
+6. PAYMENT — FR-006
+
+The application supports UPI, debit cards and credit cards.
+
+Successful payments must generate an order confirmation.
+
+Failed payments must not generate confirmed orders.
+
+7. REFUND — FR-007
+
+Refund requests must be processed within 5–7 business days after approval.
+
+8. USER ROLES — FR-008
+
+The application supports three user roles:
+
+Administrator, Customer and Support Executive.
+
+Only administrators can modify product prices.
+
+9. PERFORMANCE — NFR-001
+
+The application must respond to standard user requests within two seconds.
+
+10. AVAILABILITY — NFR-002
+
+The system must maintain 99.9% monthly availability.
+
+11. SECURITY — NFR-003
+
+Sensitive information must be encrypted during transmission and storage.
+
+12. TESTING REQUIREMENTS — TR-001
+
+All functional requirements must be validated using positive, negative and boundary-value test cases where applicable.
+
+Defects must be documented with a description, reproduction steps, expected result and actual result.
