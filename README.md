@@ -63,20 +63,6 @@ flowchart TD
 | PyPDF | PDF extraction |
 | python-docx | Word document extraction |
 
-## 📸 Application Screenshots
-
-### Application Dashboard
-
-![Dashboard](screenshots/homepage.png)
-
-### Intelligent Document Question Answering
-
-![Question Answering](screenshots/question_answering.png)
-
-### Automated Test Case Generation
-
-![Test Case Generation](screenshots/test_case_generation.png)
-
 ## 🚀 Installation and Setup
 
 ### Prerequisites
@@ -89,7 +75,7 @@ flowchart TD
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/dimpplemundhra/RAG-QA-Assistant.git
+git clone https://github.com/dimpple.mundhra/RAG-QA-Assistant.git
 cd RAG-QA-Assistant
 ```
 
